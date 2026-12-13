@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="https://github.com/diegoeduardo-dev/TizenCameraV380" version="1.0.0" viewmodes="maximized">
+    <tizen:application id="TzCamV3801.TizenCameraV380" package="TzCamV3801" required_version="10.0"/>
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:profile name="tv-samsung"/>
+    <tizen:metadata key="http://samsung.com/tv/metadata/devel.api.version" value="10.0"/>
+    <content src="index.html"/>
+    <icon src="assets/icon.png"/>
+    <name>TizenCameraV380</name>
+</widget>

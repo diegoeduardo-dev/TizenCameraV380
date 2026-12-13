@@ -1,0 +1,55 @@
+:root {
+    --bg-canvas: #0b0f14;
+    --bg-stage: #06080b;
+    --bg-panel: #131922;
+    --bg-surface: #1a222e;
+    --bg-surface-hover: #222d3d;
+    --bg-input: #0e141c;
+    --bg-scrim-top: linear-gradient(180deg, rgba(6, 8, 11, 0.86) 0%, rgba(6, 8, 11, 0.42) 68%, rgba(6, 8, 11, 0) 100%);
+    --bg-scrim-bottom: linear-gradient(0deg, rgba(6, 8, 11, 0.92) 0%, rgba(6, 8, 11, 0.56) 72%, rgba(6, 8, 11, 0) 100%);
+
+    --border-subtle: rgba(148, 163, 184, 0.16);
+    --border-strong: rgba(148, 163, 184, 0.32);
+    --border-selected: #3b82f6;
+
+    --text-primary: #f1f5f9;
+    --text-secondary: #9fb0c3;
+    --text-muted: #8194a8;
+    --text-on-accent: #ffffff;
+
+    --accent: #2563eb;
+    --accent-focus: #3b82f6;
+    --accent-soft: rgba(59, 130, 246, 0.16);
+    --focus-ring: #f8fafc;
+    --focus-glow: rgba(59, 130, 246, 0.45);
+
+    --status-live: #22c55e;
+    --status-live-bg: rgba(34, 197, 94, 0.16);
+    --status-live-text: #86efac;
+
+    --status-warn: #f59e0b;
+    --status-warn-bg: rgba(245, 158, 11, 0.16);
+    --status-warn-text: #fcd34d;
+
+    --status-error: #ef4444;
+    --status-error-bg: rgba(239, 68, 68, 0.16);
+    --status-error-text: #fca5a5;
+
+    --status-neutral-bg: rgba(148, 163, 184, 0.14);
+    --status-neutral-text: #cbd5e1;
+
+    --font-sans: "SamsungOne", "Noto Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+    --radius-sm: 0.5rem;
+    --radius-md: 0.875rem;
+    --radius-lg: 1.125rem;
+    --radius-pill: 999px;
+
+    --safe-x: 4.5rem;
+    --safe-y: 3rem;
+
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --duration-fast: 150ms;
+    --duration-normal: 220ms;
+}

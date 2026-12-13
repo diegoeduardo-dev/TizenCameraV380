@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="https://github.com/diegoeduardo-dev/TizenCameraV380/TransportProbe" version="1.0.0" viewmodes="maximized">
+    <tizen:application id="TzCamPrb01.TransportProbe" package="TzCamPrb01" required_version="10.0"/>
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:profile name="tv-samsung"/>
+    <tizen:metadata key="http://samsung.com/tv/metadata/devel.api.version" value="10.0"/>
+    <content src="index.html"/>
+    <name>TransportProbe</name>
+</widget>

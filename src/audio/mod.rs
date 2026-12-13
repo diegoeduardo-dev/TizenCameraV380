@@ -1,6 +1,9 @@
 mod bridge;
 mod ima_adpcm;
 
+#[cfg(test)]
+mod tests;
+
 pub use ima_adpcm::{ImaHeader, decode_ima_block, parse_ima_header};
 
 pub const IMA_ADPCM_PACKET_TYPE: u8 = 0x16;

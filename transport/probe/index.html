@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Transport Probe</title>
+    <style>
+        body { margin: 0; padding: 32px 48px; background: #101418; color: #e8edf2; font: 22px/1.4 sans-serif; }
+        h1 { margin: 0 0 8px; font-size: 34px; }
+        #summary { margin: 12px 0 20px; font-size: 28px; }
+        #summary.pass { color: #5fd38d; }
+        #summary.fail { color: #ff7b72; }
+        .line { margin: 4px 0; word-break: break-all; font-family: monospace; font-size: 18px; }
+        .line.pass { color: #5fd38d; }
+        .line.fail, .line.error { color: #ff7b72; }
+        .line.skipped { color: #8b98a5; }
+    </style>
+    <script src="probe.config.js"></script>
+    <script src="transport/transportShared.js"></script>
+    <script src="transport/transportClient.js"></script>
+    <script src="probe/probeSuite.js"></script>
+</head>
+<body>
+    <h1>Transport Probe</h1>
+    <div id="summary">Running</div>
+    <div id="output"></div>
+    <script src="probe/probe.js"></script>
+</body>
+</html>

@@ -1,3 +1,4 @@
+pub mod audio;
 pub mod v380;
 
 #[unsafe(no_mangle)]
